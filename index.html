@@ -1,0 +1,1026 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉLÉGANCE — Парикмахерская</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --cream: #f8f5ef;
+    --white: #fffefa;
+    --dark: #292721;
+    --muted: #817a70;
+    --gold: #b18b61;
+    --line: #e9e2d8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+/* ШАПКА */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,254,250,.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(220,210,195,.5);
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 34px;
+    font-size: 13px;
+    color: #625d55;
+}
+
+.nav-links a {
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-button {
+    padding: 13px 25px;
+    background: var(--dark);
+    color: white;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.nav-button:hover {
+    background: var(--gold);
+}
+
+/* ГЛАВНЫЙ ЭКРАН */
+
+.hero {
+    min-height: 690px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+        linear-gradient(90deg, rgba(30,27,23,.72), rgba(30,27,23,.12)),
+        url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=2000&q=90') center 40%/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 100px 0;
+}
+
+.hero-label {
+    color: #e2c6a5;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.08;
+    font-weight: 400;
+    margin-bottom: 27px;
+}
+
+.hero h1 span {
+    color: #e5c7a2;
+    font-style: italic;
+}
+
+.hero p {
+    max-width: 470px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #eee8df;
+    margin-bottom: 38px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.gold-button {
+    display: inline-block;
+    padding: 17px 32px;
+    background: var(--gold);
+    color: white;
+    border: 1px solid var(--gold);
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.gold-button:hover {
+    background: #98734d;
+    border-color: #98734d;
+    transform: translateY(-3px);
+}
+
+.hero-link {
+    font-size: 12px;
+    border-bottom: 1px solid rgba(255,255,255,.5);
+    padding-bottom: 5px;
+}
+
+/* ОБЩИЕ ЗАГОЛОВКИ */
+
+section {
+    padding: 110px 0;
+}
+
+.section-top {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-label {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(35px, 4vw, 53px);
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 17px;
+}
+
+/* УСЛУГИ */
+
+.services {
+    background: var(--cream);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 36px 30px;
+    border: 1px solid var(--line);
+    transition: .35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 50px rgba(50,40,25,.07);
+}
+
+.service-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #d7c4ac;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 25px;
+    margin-bottom: 13px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.service-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 27px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+}
+
+.price {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.service-arrow {
+    color: var(--gold);
+    font-size: 20px;
+}
+
+/* О САЛОНЕ */
+
+.about {
+    background: var(--white);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.about-photo {
+    position: relative;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+}
+
+.about-photo::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: -20px;
+    bottom: -20px;
+    border: 1px solid #c9a981;
+    z-index: -1;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 4vw, 54px);
+    line-height: 1.2;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.about-stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid var(--line);
+}
+
+.stat strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 500;
+    color: var(--gold);
+}
+
+.stat span {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* ГАЛЕРЕЯ */
+
+.gallery {
+    background: var(--cream);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-template-rows: 260px 260px;
+    gap: 15px;
+}
+
+.gallery-item {
+    overflow: hidden;
+}
+
+.gallery-item:first-child {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+/* ПРЕИМУЩЕСТВА */
+
+.benefits {
+    background: #302d27;
+    color: white;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+    text-align: center;
+}
+
+.benefit-icon {
+    color: #d1ad83;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.benefit h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 13px;
+}
+
+.benefit p {
+    color: #bcb5a9;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ЗАПИСЬ */
+
+.booking {
+    background: #f3ede4;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 85px;
+    align-items: center;
+}
+
+.booking-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(40px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.booking-info p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 430px;
+}
+
+.contact-list {
+    margin-top: 35px;
+}
+
+.contact-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #ded5c9;
+    font-size: 13px;
+}
+
+.contact-item span {
+    color: var(--gold);
+    margin-right: 12px;
+}
+
+.booking-form {
+    background: var(--white);
+    padding: 42px;
+    box-shadow: 0 20px 60px rgba(60,45,25,.06);
+}
+
+.booking-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.form-subtitle {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 27px;
+}
+
+.booking-form input,
+.booking-form select {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 14px;
+    border: 1px solid var(--line);
+    background: #fffefa;
+    color: var(--dark);
+    outline: none;
+    font-size: 13px;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+    border-color: var(--gold);
+}
+
+.booking-form button {
+    width: 100%;
+    cursor: pointer;
+}
+
+.form-message {
+    margin-top: 15px;
+    color: #9a6346;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ПОДВАЛ */
+
+footer {
+    background: #292721;
+    color: white;
+    padding: 55px 0 25px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.footer-logo span {
+    color: #d1ad83;
+}
+
+.footer-top p {
+    color: #bdb5aa;
+    font-size: 12px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #49453d;
+    padding-top: 22px;
+    color: #999187;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* АДАПТИВНОСТЬ */
+
+@media(max-width: 850px) {
+    .nav-links {
+        display: none;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid,
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .about-photo {
+        max-width: 550px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 220px 220px;
+    }
+}
+
+@media(max-width: 550px) {
+    .navbar {
+        height: 72px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-button {
+        padding: 12px 15px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 620px;
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    section {
+        padding: 75px 0;
+    }
+
+    .services-grid,
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 240px 180px 180px;
+    }
+
+    .gallery-item:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .about-photo img {
+        height: 390px;
+    }
+
+    .about-photo::after {
+        right: -10px;
+        bottom: -10px;
+    }
+
+    .about-stats {
+        gap: 20px;
+    }
+
+    .booking-form {
+        padding: 25px;
+    }
+
+    .footer-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="#" class="logo">ÉLÉGANCE<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#services">Услуги</a>
+            <a href="#about">О салоне</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a href="#booking" class="nav-button">ЗАПИСАТЬСЯ</a>
+    </div>
+</header>
+
+<main>
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-label">Парикмахерская нового поколения</div>
+
+            <h1>
+                Искусство<br>
+                быть <span>красивой.</span>
+            </h1>
+
+            <p>
+                Красивые волосы — это не просто причёска.
+                Это настроение, уверенность и отражение
+                вашей индивидуальности.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#booking" class="gold-button">ЗАПИСАТЬСЯ НА ВИЗИТ</a>
+                <a href="#services" class="hero-link">Наши услуги ↓</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="services" id="services">
+    <div class="container">
+
+        <div class="section-top">
+            <div class="section-label">Наши направления</div>
+            <h2 class="section-title">Услуги и забота о волосах</h2>
+            <p class="section-description">
+                Всё необходимое для вашего идеального образа
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-number">01</div>
+                <h3>Женская стрижка</h3>
+                <p>Подбор формы, создание индивидуального образа и профессиональная стрижка.</p>
+                <div class="service-bottom">
+                    <span class="price">от 1 200 ₽</span>
+                    <span class="service-arrow">↗</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">02</div>
+                <h3>Мужская стрижка</h3>
+                <p>Современные и классические варианты стрижек для любого стиля.</p>
+                <div class="service-bottom">
+                    <span class="price">от 800 ₽</span>
+                    <span class="service-arrow">↗</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">03</div>
+                <h3>Детская стрижка</h3>
+                <p>Аккуратные стрижки и комфортный подход к маленьким клиентам.</p>
+                <div class="service-bottom">
+                    <span class="price">от 600 ₽</span>
+                    <span class="service-arrow">↗</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">04</div>
+                <h3>Окрашивание</h3>
+                <p>Обновление цвета, красивые оттенки и современные техники.</p>
+                <div class="service-bottom">
+                    <span class="price">от 2 500 ₽</span>
+                    <span class="service-arrow">↗</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">05</div>
+                <h3>Укладка</h3>
+                <p>Объёмные укладки, локоны, причёски для повседневных и особенных случаев.</p>
+                <div class="service-bottom">
+                    <span class="price">от 1 000 ₽</span>
+                    <span class="service-arrow">↗</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">06</div>
+                <h3>Уход за волосами</h3>
+                <p>Профессиональный уход для мягкости, блеска и красивого внешнего вида волос.</p>
+                <div class="service-bottom">
+                    <span class="price">от 1 500 ₽</span>
+                    <span class="service-arrow">↗</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- О САЛОНЕ -->
+<section class="about" id="about">
+    <div class="container about-grid">
+
+        <div class="about-text">
+            <div class="section-label">Философия ÉLÉGANCE</div>
+
+            <h2>Ваша красота — наше вдохновение</h2>
+
+            <p>
+                Мы верим, что каждая деталь имеет значение.
+                От первого знакомства до финального результата —
+                мы стремимся сделать ваше посещение особенным.
+            </p>
+
+            <p>
+                В нашей парикмахерской сочетаются профессиональный
+                подход, качественные материалы и атмосфера,
+                в которой можно расслабиться и уделить время себе.
+            </p>
+
+            <div class="about-stats">
+                <div class="stat">
+                    <strong>5+</strong>
+                    <span>Лет опыта</span>
+                </div>
+
+                <div class="stat">
+                    <strong>1000+</strong>
+                    <span>Довольных клиентов</span>
+                </div>
+
+                <div class="stat">
+                    <strong>6</strong>
+                    <span>Видов услуг</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+<section class="gallery" id="gallery">
+    <div class="container">
+
+        <div class="section-top">
+            <div class="section-label">Вдохновение</div>
+            <h2 class="section-title">Красота в деталях</h2>
+            <p class="section-description">
+                Атмосфера, стиль и красивые волосы
+            </p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=90" alt="Укладка волос">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=90" alt="Красивые волосы">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=90" alt="Образ">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=90" alt="Причёска">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?auto=format&fit=crop&w=700&q=90" alt="Уход за волосами">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ПРЕИМУЩЕСТВА -->
+<section class="benefits">
+    <div class="container">
+
+        <div class="section-top">
+            <div class="section-label">Почему выбирают нас</div>
+            <h2 class="section-title">Особенное отношение к каждому</h2>
+        </div>
+
+        <div class="benefits-grid">
+
+            <div class="benefit">
+                <div class="benefit-icon">✧</div>
+                <h3>Профессионализм</h3>
+                <p>Внимание к деталям и индивидуальный подход к каждому образу.</p>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">◇</div>
+                <h3>Качество</h3>
+                <p>Используем профессиональные средства и современные технологии.</p>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">♡</div>
+                <h3>Комфорт</h3>
+                <p>Создаём уютную атмосферу, в которой приятно проводить время.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ЗАПИСЬ -->
+<section class="booking" id="booking">
+    <div class="container booking-grid">
+
+        <div class="booking-info">
+            <div class="section-label">Будем рады встрече</div>
+
+            <h2>Время уделить внимание себе</h2>
+
+            <p>
+                Выберите услугу и удобную дату.
+                Заполните форму, и мы подготовим сообщение
+                для отправки в WhatsApp.
+            </p>
+
+            <div class="contact-list">
+                <div class="contact-item">
+                    <span>☎</span> +7 (999) 123-45-67
+                </div>
+
+                <div class="contact-item">
+                    <span>⌖</span> Ваш город, ул. Центральная, 10
+                </div>
+
+                <div class="contact-item">
+                    <span>◷</span> Ежедневно с 09:00 до 21:00
+                </div>
+            </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+            <h3>Онлайн-запись</h3>
+
+            <p class="form-subtitle">
+                Заполните данные для оформления заявки
+            </p>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Ваше имя"
+                required
+            >
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Ваш номер телефона"
+                required
+            >
+
+            <select id="service" required>
+                <option value="">Выберите услугу</option>
+                <option>Женская стрижка</option>
+                <option>Мужская стрижка</option>
+                <option>Детская стрижка</option>
+                <option>Окрашивание</option>
+                <option>Укладка</option>
+                <option>Уход за волосами</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <button type="submit" class="gold-button">
+                ОТПРАВИТЬ ЗАЯВКУ В WHATSAPP
+            </button>
+
+            <div class="form-message" id="formMessage"></div>
+        </form>
+
+    </div>
+</section>
+
+</main>
+
+<footer id="contacts">
+    <div class="container">
+
+        <div class="footer-top">
+            <div class="footer-logo">ÉLÉGANCE<span>.</span></div>
+
+            <p>
+                Пространство красоты и заботы о себе
+            </p>
+
+            <a href="#booking" class="gold-button">ЗАПИСАТЬСЯ</a>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 ÉLÉGANCE. Все права защищены.
+        </div>
+
+    </div>
+</footer>
+
+<script>
+const form = document.getElementById('bookingForm');
+const message = document.getElementById('formMessage');
+
+// ВАЖНО: замени номер ниже на номер парикмахерской.
+// Укажи код страны и цифры без плюса, пробелов и скобок.
+const WHATSAPP_NUMBER = '79991234567';
+
+// Устанавливаем минимальную дату — сегодня.
+const dateInput = document.getElementById('date');
+const today = new Date();
+const localToday = new Date(
+    today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split('T')[0];
+
+dateInput.min = localToday;
+
+form.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const date = document.getElementById('date').value;
+
+    if (!name || !phone || !service || !date) {
+        message.textContent = 'Пожалуйста, заполните все поля.';
+        return;
+    }
+
+    if (WHATSAPP_NUMBER === '79991234567') {
+        message.textContent = 'Сначала укажите настоящий номер WhatsApp в настройках сайта.';
+        return;
+    }
+
+    const formattedDate = new Date(date + 'T12:00:00')
+        .toLocaleDateString('ru-RU');
+
+    const text =
+        'Здравствуйте! Хочу записаться в парикмахерскую ÉLÉGANCE.%0A%0A' +
+        'Имя: ' + encodeURIComponent(name) + '%0A' +
+        'Телефон: ' + encodeURIComponent(phone) + '%0A' +
+        'Услуга: ' + encodeURIComponent(service) + '%0A' +
+        'Дата: ' + encodeURIComponent(formattedDate);
+
+    const whatsappUrl =
+        'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + text;
+
+    window.location.href = whatsappUrl;
+});
+</script>
+
+</body>
+</html>
